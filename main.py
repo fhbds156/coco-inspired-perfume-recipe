@@ -2,21 +2,20 @@
 
 import os
 
-RECIPE = """First Light in Palermo (15 ml, Coco Mademoiselle-inspired)
+RECIPE = """First Light in Palermo - Coco Mademoiselle-inspired, mixed in an afternoon
 
-Need: oils below, perfumer's alcohol (or 190-proof vodka), 15 ml amber spray bottle.
+Need: craft-store fragrance oils, perfumer's alcohol (or 190-proof vodka), 15 ml spray bottle.
 
-Drops into bottle, base first:
+1. Drops in, base first:
 Base: white musk 8, vanilla 6, patchouli 4, vetiver 2
 Heart: May rose 6, jasmine 6, lychee 4
-Top: Sicilian/sweet orange 3, bergamot FCF 3
-Fill to 14.5 ml with alcohol (~15%), cap, shake 30 sec. Rest 48 h in the dark, shaking daily.
+Top: Sicilian orange 3, bergamot FCF 3
+2. Top up to 14 ml with alcohol; cap, shake 30 sec.
+3. Rest overnight in the dark, shake once. No long maceration.
+4. Twist: add a citrus veil, 3 more drops each of orange and bergamot FCF, so the opening sparkles over the heart, not sinking into the base.
 
-Twist: then add a citrus veil, 3 more drops each of orange and bergamot FCF, so the opening sparkles over the rose-jasmine heart, not sinking into the base.
-
-Smell: bright citrus; rosy jasmine, juicy lychee; warm, clean patchouli-vanilla musk.
-
-Safety: FCF bergamot only (plain bergamot burns sunlit skin); patch-test; flammable.
+Smell: bright citrus; rosy jasmine, juicy lychee; warm patchouli-vanilla musk.
+Safety: FCF bergamot only (plain burns in sun); patch-test; flammable.
 Tweak: brighter +3 orange; softer +3 musk, -2 patchouli.
 """
 
